@@ -1,0 +1,56 @@
+# Wilson Falco Neto, MD
+
+> Brazilian physician (MD, Faculdade de Medicina de Catanduva, FAMECA, 2025) and researcher in injury epidemiology. Uses national health data (DATASUS), spatial methods and evidence synthesis to study burns, traumatic brain injury and access to specialized care in Brazil's public health system (SUS). Also known as Wilson Falco.
+
+## About
+- Roles: founder (2025) and collaborator (since 2026), Plastic Surgery Research Group (PSR FAMECA); peer reviewer, Brazilian Burns Journal (Brazilian Burns Society), since 2026
+- Teaching: founded a research methodology tutoring program at FAMECA that has reached more than 600 medical students
+- Funding: CNPq research scholarship (2025) for pre-clinical research on ocular burns
+- Output: 16 peer-reviewed articles, 3 as first author on burns
+- Training: Principles and Practice of Clinical Research (PPCR), Harvard T.H. Chan School of Public Health, March to December 2026
+- Recognition: top honors with the Scientific Research Excellence Award at graduation, FAMECA (2025); among the best Brazilian projects, Harvard Health System Innovation Lab Hackathon (2024); best work, Brazilian Burns Congress, Campinas (2026)
+- Topics: burn epidemiology, infodemiology, spatial epidemiology, medical demography, neurotrauma, systematic reviews and meta-analysis, machine learning in health
+
+## Key findings (first-author studies)
+- Access to burn care: 1,164 patients treated at the Catanduva burn unit (2018–2022) came from 277 cities and traveled 179 km on average; patients from farther away had larger burns (Acta Cir Bras, 2025, https://doi.org/10.1590/acb407425).
+- Infodemiology: across 64,380 burn hospitalizations in Brazil (2023–2024), Google search interest for "queimadura" correlated moderately with state incidence in 2023 (rho = 0.44), suggesting a complementary role in burn surveillance (Acta Cir Bras, 2026, https://doi.org/10.1590/acb416726).
+
+## Selected publications
+- [Epidemiology of burns in Peru: a systematic review and single-arm meta-analysis (Rev Bras Cir Plást, 2026, first author)](https://doi.org/10.1055/s-0045-1814411)
+- [Spatial and temporal patterns of burn-related search interest in Brazil (Acta Cir Bras, 2026, first author)](https://doi.org/10.1590/acb416726)
+- [Geographical distribution and access of burn victims to a specialized treatment unit (Acta Cir Bras, 2025, first author)](https://doi.org/10.1590/acb407425)
+- [Protocolized natriuresis-guided diuretic therapy in acute heart failure (Critical Care, 2025)](https://doi.org/10.1186/s13054-025-05707-x)
+- [Optimal timing of anticoagulation after ischemic stroke in atrial fibrillation (Clin Res Cardiol, 2026)](https://doi.org/10.1007/s00392-025-02835-w)
+- [Artificial intelligence for erythematous-squamous dermatological diseases (An Bras Dermatol, 2025)](https://doi.org/10.1016/j.abd.2025.501169)
+
+## Blog: research summaries (plain-language summaries of published studies)
+- [How far do burn patients travel for specialized care in Brazil?](https://falco-md.github.io/blog/burn-care-access-brazil/): 1,164 patients treated at the Catanduva burn unit came from 277 cities and traveled 179 km on average. What our study in Acta Cirúrgica Brasileira shows about access to burn care in Brazil.
+- [Can Google searches help monitor burns in Brazil?](https://falco-md.github.io/blog/google-trends-burn-surveillance-brazil/): Across 64,380 burn hospitalizations in 2023–2024, Google search interest for "queimadura" correlated moderately with state incidence in 2023. What our infodemiology study found, and its limits.
+- [Burns in Peru: what 12 studies and 3,446 patients tell us](https://falco-md.github.io/blog/burns-in-peru-meta-analysis/): Our systematic review and meta-analysis of burns in Peru: 3,446 patients, mostly male children burned at home by hot liquids, with a pooled infection rate of 31.7% and mortality of 1.88%.
+- [What is an academic health league?](https://falco-md.github.io/blog/what-is-an-academic-health-league/): Academic leagues are everywhere in Brazilian health schools, but rarely defined. From 23 experience reports, our study in Medicina (Ribeirão Preto) proposes a definition.
+
+## Blog: essays (first published on LinkedIn)
+- [A visit to CIDACS (Fiocruz Bahia): Brazil's health data at population scale](https://falco-md.github.io/blog/visit-cidacs-fiocruz-bahia/) (2026-11-06): Visiting CIDACS, home of the 100 Million Brazilian Cohort: the bottleneck in Brazilian epidemiology is not data, it is integration, governance and the capacity to use it well.
+- [Brazil needs a national physician-scientist plan](https://falco-md.github.io/blog/physician-scientist-plan-brazil/) (2026-07-16): In Brazil, scientific training in medicine is deferred until after residency, and talented physician-scientists leave. Why the country needs a clear, funded policy to train and retain them.
+- [5 fatal mistakes that destroy an epidemiological study](https://falco-md.github.io/blog/five-fatal-mistakes-epidemiological-study/) (2026-05-23): Selection bias, correlation versus causation, p-hacking, uncontrolled confounding and conclusions beyond the data: five methodological flaws that can sink an epidemiological study.
+- [The use of skin explants in Brazil: a scoping review](https://falco-md.github.io/blog/skin-explants-brazil-scoping-review/) (2026-04-29): Our scoping review in Alternatives to Laboratory Animals (ATLA): Brazilian research on human skin explants is concentrated in the Southeast. Why that geographic skew is a research disparity.
+- [Does the "spark" have diminishing marginal utility?](https://falco-md.github.io/blog/spark-diminishing-marginal-utility/) (2026-03-22): A first paper means everything to a student; the hundredth means little to a senior. What the economic idea of diminishing marginal utility says about curiosity, metrics and Publish or Perish in academic medicine.
+
+## Press coverage (Portuguese)
+- [Estudo da Unifipa analisa buscas no Google sobre queimaduras no Brasil (O Regional, 2026-11-22)](https://www.oregional.com.br/noticias/estudo-da-unifipa-analisa-buscas-no-google-sobre-queimaduras-no-brasil)
+- [Grupo de Pesquisa em Cirurgia Plástica recebe premiação nacional (O Regional, 2026-06-18)](https://www.oregional.com.br/noticias/grupo-de-pesquisa-em-cirurgia-plastica-recebe-premiacao-nacional)
+- [Estudo da Fameca indica alternativas ao uso de animais em laboratório (O Regional, 2026-04-24)](https://www.oregional.com.br/noticias/estudo-da-fameca-indica-alternativas-ao-uso-de-animais-em-laboratorio)
+- [No Peru, estudo liderado pela Unifipa analisa 3 mil casos de queimaduras (O Regional, 2026-02-25)](https://www.oregional.com.br/noticias/no-peru-estudo-liderado-pela-unifipa-analisa-3-mil-casos-de-queimaduras)
+- [Artigo sobre Ligas Acadêmicas da UNIFIPA/FAMECA em parceria com a UECE é aceito em revista da USP (UNIFIPA, 2025-04-23)](https://unifipa.edu.br/noticias/detalhes/14265)
+- [Medicina e Enfermagem da Unifipa estão entre os melhores do país (O Regional, 2025-04-16)](https://www.oregional.com.br/noticias/medicina-e-enfermagem-da-unifipa-estao-entre-os-melhores-do-pais)
+- [Medicina e Enfermagem da UNIFIPA estão entre os melhores cursos do Brasil (UNIFIPA, 2025-04-13)](https://unifipa.edu.br/noticias/detalhes/14249)
+- [Aluno da Fameca participa de competição organizada por laboratório de Harvard (O Regional, 2024-04-17)](https://oregional.com.br/noticias/aluno-da-fameca-participa-de-competicao-organizada-por-laboratorio-de-harvard)
+- [Aluno da Medicina/FAMECA UNIFIPA compete no Harvard Health System Innovation Lab Hackathon (Gnoticia, 2024-04-16)](https://gnoticia.com.br/aluno-da-medicina-fameca-unifipa-compete-no-harvard-health-system-innovation-lab-hackathon/)
+
+## Profiles
+- [Google Scholar](https://scholar.google.com/citations?user=hybGDhoAAAAJ)
+- [Lattes CV (CNPq)](https://lattes.cnpq.br/2342117944592205)
+- [Website](https://falco-md.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/wilson-f-007774)
+- [Instagram @falcow.medicina](https://www.instagram.com/falcow.medicina/)
+- [YouTube @falcow.medicina](https://www.youtube.com/@falcow.medicina)
